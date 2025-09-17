@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160">
+  <rect width="360" height="160" rx="12" fill="#fff"/>
+  <rect x="0" y="0" width="360" height="160" rx="12" fill="none" stroke="#111" stroke-width="2"/>
+  <path d="M280 0 v160" stroke="#111" stroke-dasharray="10 8" stroke-width="2"/>
+  <path d="M120 0 v160" stroke="#111" stroke-dasharray="10 8" stroke-width="2"/>
+  <circle cx="180" cy="80" r="34" fill="#CFEFFF"/>
+  <path d="M140 40 C 200 20, 240 100, 320 120 L320 160 L120 160 Z" fill="#2EA4FF"/>
+  <g transform="translate(155,65)">
+    <path d="M0 12 L48 18 C54 19 57 22 57 25 C57 28 54 31 48 32 L0 38 Z" fill="#111"/>
+    <polygon points="0,12 9,17 0,19" fill="#111"/>
+  </g>
+  <g transform="translate(296,32)">
+    <rect width="32" height="96" fill="#111" opacity="0.9"/>
+    <rect x="3" y="8" width="26" height="80" fill="#fff"/>
+    <g stroke="#111" stroke-width="2">
+      <path d="M6 14 v70"/>
+      <path d="M12 14 v70"/>
+      <path d="M18 14 v70"/>
+      <path d="M24 14 v70"/>
+    </g>
+  </g>
+  <circle cx="0" cy="80" r="16" fill="#000"/>
+  <circle cx="360" cy="80" r="16" fill="#000"/>
+</svg>

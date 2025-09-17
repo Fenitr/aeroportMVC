@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#000"/>
+  <path d="M20 170 C 70 150, 120 110, 160 40 L 180 60 C 140 140, 80 170, 20 170 Z" fill="#2EA4FF"/>
+  <g transform="translate(60,70) rotate(-5)">
+    <path d="M0 35 L70 50 C78 52 82 56 82 60 C82 64 78 68 70 70 L0 85 Z" fill="#fff"/>
+    <polygon points="0,35 16,44 0,48" fill="#fff"/>
+  </g>
+</svg>
